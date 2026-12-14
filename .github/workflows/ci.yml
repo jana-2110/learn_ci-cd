@@ -1,0 +1,27 @@
+name: python CI pipeline
+
+on:
+    push:
+        branches:
+            -main
+    pull_request:
+        branches:
+            -main
+job:
+    test:
+        runs-on: ubuntu-latest
+        steps:
+            -name: Checkout code
+             uses: actions/chesckout@v4
+
+            -name: setup python
+             uses: actions/setup-python@v4
+             with:
+                python-version: "3.12"
+            
+            -name: install dependencies
+              run: |
+                pip install -r requirements.txt
+            -name: run tests
+             run: |
+                pytest -v
