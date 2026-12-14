@@ -20,7 +20,7 @@ job:
                 python-version: "3.12"
             
             -name: install dependencies
-              run: |
+            run: |
                 pip install -r requirements.txt
             -name: run tests
              run: |
