@@ -12,11 +12,11 @@ job:
         runs-on: ubuntu-latest
         steps:
             -name: Checkout code
-             uses: actions/chesckout@v4
+            uses: actions/chesckout@v7
 
             -name: setup python
-             uses: actions/setup-python@v5
-             with:
+            uses: actions/setup-python@v5
+            with:
                 python-version: "3.12"
             
             -name: install dependencies
